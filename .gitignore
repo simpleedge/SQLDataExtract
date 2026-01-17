@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Output files
+*.csv
+*.json
+*.xlsx
+*.xls
+output/
+exports/
+
+# Configuration files with sensitive data
+config.json
+config.*.json
+!config.example.json
+!config.*.example.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

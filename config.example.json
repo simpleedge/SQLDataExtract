@@ -1,0 +1,6 @@
+{
+  "db_type": "sqlite",
+  "connection": {
+    "database": "example.db"
+  }
+}
